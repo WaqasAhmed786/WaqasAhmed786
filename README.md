@@ -56,7 +56,8 @@ Whatever your business — medical, cleaning, education, recruitment or retail �
 **Custom Development** — HTML5, CSS3, JavaScript, Bootstrap, PHP (WordPress), mobile-first responsive builds
 **Performance & Security** — Core Web Vitals (LCP, CLS, TBT), WP Rocket, caching, image optimisation, Wordfence, speed audits
 **SEO** — technical audits, on/off-page SEO, keyword research, Rank Math / Yoast / AIOSEO, Search Console, GA4, Semrush, Ahrefs, Screaming Frog
-**Email Marketing & CRM** — Brevo automations & nurture sequences, GoHighLevel pipelines/funnels/workflows, lead-capture forms, WhatsApp lead flows
+**GoHighLevel (GHL)** — funnels, pipelines, workflows & automations, CRM setup, calendars/booking, lead-capture forms, WhatsApp lead flows
+**Email Marketing** — Brevo automations & multi-email nurture sequences, list segmentation, form triggers
 
 ## 🎓 Education
 
