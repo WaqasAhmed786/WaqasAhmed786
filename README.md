@@ -2,7 +2,7 @@
 
 ### WordPress Website Developer
 
-My main niche is **WordPress website development** — business websites, WooCommerce stores and job portals for international clients in **Ireland, New Zealand, the UAE and Pakistan**. Complete, tested flows (checkout, dashboards, job posting & applications), delivered on deadline and manageable by the client without code.
+My main niche is **WordPress website development** — business websites, WooCommerce stores and job portals for international clients in **Ireland, New Zealand, Canada, the USA, the Netherlands, the UAE and Pakistan**. Complete, tested flows (checkout, dashboards, job posting & applications), delivered on deadline and manageable by the client without code.
 
 📍 Dera Ghazi Khan, Pakistan — **Remote (Worldwide)**
 🌐 Portfolio: https://waqasahmed786.github.io/
