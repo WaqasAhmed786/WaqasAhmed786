@@ -1,0 +1,47 @@
+# Hi, I'm Waqas Ahmed 👋
+
+### WordPress Website Developer
+
+My main niche is **WordPress website development** — business websites, WooCommerce stores and job portals for international clients in **Ireland, New Zealand, the UAE and Pakistan**. Complete, tested flows (checkout, dashboards, job posting & applications), delivered on deadline and manageable by the client without code.
+
+📍 Dera Ghazi Khan, Pakistan — **Remote (Worldwide)**
+🌐 Portfolio: https://waqasahmed786.github.io/
+📧 waqasahmed.390430@gmail.com
+💼 [LinkedIn](https://www.linkedin.com/in/waqasahmed189/)
+
+---
+
+## 🚀 Selected Work
+
+| Project | What I did | Market |
+|---|---|---|
+| **[Nurse Jobs Ireland](https://nursejobsireland.com/)** | Full WooCommerce job-portal redevelopment — paid job packages, employer & nurse dashboards, guest apply flow, Stripe payments, custom chatbot plugin and request-tracker plugin | Ireland 🇮🇪 |
+| **[PM Training School](https://pmtrainingschool.com/)** | Technical audit of 239 pages, Divi builder repairs (17+ pages), form/payment fixes (62 forms), Core Web Vitals raised to 91–95 mobile, 30-day / 11-email Brevo automation | New Zealand 🇳🇿 |
+| **[Used Furniture Buyers Dubai](https://used-furniturebuyersdubai.com/)** | Business website + SEO | UAE 🇦🇪 |
+| **[Fami Online Store](https://famionlinestore.com/)** | WooCommerce online store | Pakistan 🇵🇰 |
+| **[MegaSoft IT Sol](https://megasoftitsol.com/)** | IT services website | Pakistan 🇵🇰 |
+
+## 🛠️ Services
+
+**Main niche: WordPress website development.** Around it, I also offer:
+
+**WordPress & WooCommerce** — custom/child themes, ACF, custom plugin development, Gutenberg, site migrations, staging-to-live launches
+**Page Builders** — Elementor Pro (expert), Divi, WPBakery, Avada
+**Payments & Stores** — Stripe (cards, Klarna, Apple/Google Pay, Link), PayPal, Revolut, subscriptions & job-package/credit systems, VAT checkout
+**Custom Development** — HTML5, CSS3, JavaScript, Bootstrap, PHP (WordPress), mobile-first responsive builds
+**Performance & Security** — Core Web Vitals (LCP, CLS, TBT), WP Rocket, caching, image optimisation, Wordfence, speed audits
+**SEO** — technical audits, on/off-page SEO, keyword research, Rank Math / Yoast / AIOSEO, Search Console, GA4, Semrush, Ahrefs, Screaming Frog
+**Email Marketing & CRM** — Brevo automations & nurture sequences, GoHighLevel pipelines/funnels/workflows, lead-capture forms, WhatsApp lead flows
+
+## 🎓 Education
+
+**Bachelor of Information Technology** — Ghazi University, Dera Ghazi Khan (2019–2023)
+
+## 🌍 Languages & Availability
+
+English (professional) • Urdu (native)
+**Available remote worldwide** — full-time remote, contract or project-based; immediate start.
+
+---
+
+⭐ *I audit and fix complex existing sites without breaking live design — and I test every flow end to end before calling it done.*
