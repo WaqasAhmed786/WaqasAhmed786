@@ -7,6 +7,7 @@ My main niche is **WordPress website development** — business websites, WooCom
 📍 Dera Ghazi Khan, Pakistan — **Remote (Worldwide)**
 🌐 Portfolio: https://waqasahmed786.github.io/
 📧 waqasahmed.390430@gmail.com
+💬 WhatsApp: [+92 311 6225108](https://wa.me/923116225108)
 💼 [LinkedIn](https://www.linkedin.com/in/waqasahmed189/)
 
 ---
@@ -20,6 +21,20 @@ My main niche is **WordPress website development** — business websites, WooCom
 | **[Used Furniture Buyers Dubai](https://used-furniturebuyersdubai.com/)** | Business website + SEO | UAE 🇦🇪 |
 | **[Fami Online Store](https://famionlinestore.com/)** | WooCommerce online store | Pakistan 🇵🇰 |
 | **[MegaSoft IT Sol](https://megasoftitsol.com/)** | IT services website | Pakistan 🇵🇰 |
+
+## 🆕 Recent Projects
+
+**WordPress**
+[Healthon Academy](https://healthonacademy.co.uk/) · [SmartAid](https://smartaid.ai/) · [Uniquely Made Minds Homecare](https://ummhomecare.com/) · [Students of Success](https://studentsofsuccess.ai/) · [Terra Nova Art Therapy](http://terranovaarttherapy.ie/) · [TDM Chatting Service](https://tdmchattingservice.com/) · [SEO Kitchener](https://seokitchener.ca/) · [Septic Ottawa](https://septicottawa.ca/) · [Welding Ottawa](http://weldingottawa.ca/)
+
+**WooCommerce**
+[Fast Balloons](https://www.fastballoons.com/) · [Napkins Today](https://www.napkinstoday.com/) · [IT Nation](https://itnation.org/)
+
+**Divi**
+[PM Training School](https://www.pmtrainingschool.com/)
+
+**Hostinger Builder**
+[C.E.C. Home Sales](https://cechomesales.com/)
 
 ## 🛠️ Services
 
