@@ -30,11 +30,11 @@ My main niche is **WordPress website development** — business websites, WooCom
 
 ## 🎯 Niches I Build For
 
-- **Medical & Healthcare** — homecare, health academies, therapy practices (, , [Terra Nova Art Therapy](http://terranovaarttherapy.ie/))
+- **Medical & Healthcare** — homecare, health academies, therapy practices ([Terra Nova Art Therapy](http://terranovaarttherapy.ie/))
 - **Job Portals & Recruitment** — paid job packages, employer dashboards, application flows ([Nurse Jobs Ireland](https://nursejobsireland.com/))
-- **Education & Training** — course sites, study-plan funnels, email nurture ([PM Training School](https://pmtrainingschool.com/), )
-- **Cleaning, Home & Local Services** — enquiry-driven sites for local service businesses ([Septic Ottawa](https://septicottawa.ca/), [Welding Ottawa](http://weldingottawa.ca/), )
-- **E-commerce** — WooCommerce stores with checkout & payments ([Fast Balloons](https://www.fastballoons.com/), [Napkins Today](https://www.napkinstoday.com/), )
+- **Education & Training** — course sites, study-plan funnels, email nurture ([PM Training School](https://pmtrainingschool.com/))
+- **Cleaning, Home & Local Services** — enquiry-driven sites for local service businesses ([Septic Ottawa](https://septicottawa.ca/), [Welding Ottawa](http://weldingottawa.ca/))
+- **E-commerce** — WooCommerce stores with checkout & payments ([Fast Balloons](https://www.fastballoons.com/), [Napkins Today](https://www.napkinstoday.com/))
 - **Agencies & Professional Services** — lead-generation sites with SEO built in ([SEO Kitchener](https://seokitchener.ca/), [SmartAid](https://smartaid.ai/), [TDM Chatting Service](https://tdmchattingservice.com/))
 
 Whatever your business — medical, cleaning, education, recruitment or retail — I build the WordPress website as an enquiry, booking and sales system, not just pages.
@@ -51,6 +51,14 @@ Whatever your business — medical, cleaning, education, recruitment or retail �
 **SEO** — technical audits, on/off-page SEO, keyword research, Rank Math / Yoast / AIOSEO, Search Console, GA4, Semrush, Ahrefs, Screaming Frog
 **GoHighLevel (GHL)** — funnels, pipelines, workflows & automations, CRM setup, calendars/booking, lead-capture forms, WhatsApp lead flows
 **Email Marketing** — Brevo automations & multi-email nurture sequences, list segmentation, form triggers
+
+## 💼 Website Packages
+
+- **Starter Website — from $150:** 5–8 pages, mobile-friendly design, contact form + WhatsApp button, basic SEO, 2 revisions, delivery 5–7 days
+- **Business Website — from $399:** up to 10 pages, enquiry/booking forms, WhatsApp + GoHighLevel follow-up, local SEO, speed optimization, 3 revisions
+- **E-commerce / Job Portal — from $699:** WooCommerce store or job portal, payments (Stripe/PayPal/Revolut), dashboards & packages, email automation, full flow testing
+
+Domain, hosting, logo and content writing not included unless agreed. [Message on WhatsApp](https://wa.me/923116225108) for a free quote.
 
 ## 🎓 Education
 
