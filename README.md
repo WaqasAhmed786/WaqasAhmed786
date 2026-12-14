@@ -18,7 +18,6 @@ My main niche is **WordPress website development** — business websites, WooCom
 |---|---|---|
 | **[Nurse Jobs Ireland](https://nursejobsireland.com/)** | Full WooCommerce job-portal redevelopment — paid job packages, employer & nurse dashboards, guest apply flow, Stripe payments, custom chatbot plugin and request-tracker plugin | Ireland 🇮🇪 |
 | **[PM Training School](https://pmtrainingschool.com/)** | Technical audit of 239 pages, Divi builder repairs (17+ pages), form/payment fixes (62 forms), Core Web Vitals raised to 91–95 mobile, 30-day / 11-email Brevo automation | New Zealand 🇳🇿 |
-| **[Used Furniture Buyers Dubai](https://used-furniturebuyersdubai.com/)** | Business website + SEO | UAE 🇦🇪 |
 | **[Fami Online Store](https://famionlinestore.com/)** | WooCommerce online store | Pakistan 🇵🇰 |
 | **[MegaSoft IT Sol](https://megasoftitsol.com/)** | IT services website | Pakistan 🇵🇰 |
 
@@ -35,6 +34,17 @@ My main niche is **WordPress website development** — business websites, WooCom
 
 **Hostinger Builder**
 [C.E.C. Home Sales](https://cechomesales.com/)
+
+## 🎯 Niches I Build For
+
+- **Medical & Healthcare** — homecare, health academies, therapy practices ([Uniquely Made Minds Homecare](https://ummhomecare.com/), [Healthon Academy](https://healthonacademy.co.uk/), [Terra Nova Art Therapy](http://terranovaarttherapy.ie/))
+- **Job Portals & Recruitment** — paid job packages, employer dashboards, application flows ([Nurse Jobs Ireland](https://nursejobsireland.com/))
+- **Education & Training** — course sites, study-plan funnels, email nurture ([PM Training School](https://pmtrainingschool.com/), [Students of Success](https://studentsofsuccess.ai/))
+- **Cleaning, Home & Local Services** — enquiry-driven sites for local service businesses ([Septic Ottawa](https://septicottawa.ca/), [Welding Ottawa](http://weldingottawa.ca/), [C.E.C. Home Sales](https://cechomesales.com/))
+- **E-commerce** — WooCommerce stores with checkout & payments ([Fast Balloons](https://www.fastballoons.com/), [Napkins Today](https://www.napkinstoday.com/), [IT Nation](https://itnation.org/))
+- **Agencies & Professional Services** — lead-generation sites with SEO built in ([SEO Kitchener](https://seokitchener.ca/), [SmartAid](https://smartaid.ai/), [TDM Chatting Service](https://tdmchattingservice.com/))
+
+Whatever your business — medical, cleaning, education, recruitment or retail — I build the WordPress website as an enquiry, booking and sales system, not just pages.
 
 ## 🛠️ Services
 
