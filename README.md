@@ -11,6 +11,7 @@ My main niche is **WordPress website development**, with WooCommerce, GoHighLeve
 📧 waqasahmed.390430@gmail.com
 💬 WhatsApp: [+92 311 6225108](https://wa.me/923116225108)
 💼 [LinkedIn](https://www.linkedin.com/in/waqasahmed189/)
+🟢 [Upwork](https://www.upwork.com/freelancers/~01eda4f32b1b7cd1e5)
 
 ---
 
