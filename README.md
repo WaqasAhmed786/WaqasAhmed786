@@ -4,7 +4,7 @@
 
 I build WordPress websites that work as **enquiry, booking and sales systems** — not just pages. For **5+ years** I have helped businesses in **Ireland, New Zealand, Canada, the USA, the Netherlands, the UAE and Pakistan** turn visitors into customers, with fast, modern, fully tested websites they can manage themselves without touching code.
 
-My main niche is **WordPress website development**, with WooCommerce, GoHighLevel automation, SEO, speed optimization and Brevo email marketing as services around the build. Recent work: rebuilding **Nurse Jobs Ireland** as a complete WooCommerce job portal, and a **239-page technical audit of PM Training School (NZ)** — 62 form/payment fixes, mobile Core Web Vitals raised to **91–95**. Every project is delivered on deadline with complete tested flows: forms, payments, dashboards and emails checked end to end.
+My main niche is **WordPress website development**, with WooCommerce, **Wix, Webflow, Squarespace, Shopify and custom web development**, GoHighLevel automation, SEO, speed optimization and Brevo email marketing as services around the build. Recent work: rebuilding **Nurse Jobs Ireland** as a complete WooCommerce job portal, and a **239-page technical audit of PM Training School (NZ)** — 62 form/payment fixes, mobile Core Web Vitals raised to **91–95**. Every project is delivered on deadline with complete tested flows: forms, payments, dashboards and emails checked end to end.
 
 📍 Dera Ghazi Khan, Pakistan — **Remote (Worldwide) & Onsite**
 🌐 Portfolio: https://waqasahmed786.github.io/
@@ -47,6 +47,8 @@ Whatever your business — medical, cleaning, education, recruitment or retail �
 **Main niche: WordPress website development.** Around it, I also offer:
 
 **WordPress & WooCommerce** — custom/child themes, ACF, custom plugin development, Gutenberg, site migrations, staging-to-live launches
+**Wix · Webflow · Squarespace · Shopify** — website/store design, setup, payments, booking, SEO and migration to WordPress
+**Custom Web Development** — HTML, CSS, JavaScript, PHP, APIs, dashboards and custom integrations
 **Page Builders** — Elementor Pro (expert), Divi, WPBakery, Avada
 **Payments & Stores** — Stripe (cards, Klarna, Apple/Google Pay, Link), PayPal, Revolut, subscriptions & job-package/credit systems, VAT checkout
 **Custom Development** — HTML5, CSS3, JavaScript, Bootstrap, PHP (WordPress), mobile-first responsive builds
