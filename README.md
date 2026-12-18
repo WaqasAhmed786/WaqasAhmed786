@@ -55,6 +55,7 @@ Whatever your business — medical, cleaning, education, recruitment or retail �
 **Performance & Security** — Core Web Vitals (LCP, CLS, TBT), WP Rocket, caching, image optimisation, Wordfence, speed audits
 **SEO** — technical audits, on/off-page SEO, keyword research, Rank Math / Yoast / AIOSEO, Search Console, GA4, Semrush, Ahrefs, Screaming Frog
 **GoHighLevel (GHL)** — funnels, pipelines, workflows & automations, CRM setup, calendars/booking, lead-capture forms, WhatsApp lead flows
+**n8n Automation** — workflow automations connecting websites, CRM, email, WhatsApp, spreadsheets and APIs: lead capture, instant notifications, data sync, no manual work
 **Email Marketing** — Brevo automations & multi-email nurture sequences, list segmentation, form triggers
 
 ## 💼 Website Packages
